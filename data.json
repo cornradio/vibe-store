@@ -1,5 +1,18 @@
 [
   {
+    "name": "精选副业 · Side Hustle Direction Finder",
+    "tagline": "面向首次尝试副业的中文五问测评：给出三个可探索的方向、一个起步验证动作和可参考的案例。",
+    "logo": "https://jingxuan-fuye.pages.dev/assets/sidehustle-hero.png",
+    "url": "https://jingxuan-fuye.pages.dev/tools/sidehustle-check/",
+    "tags": [
+      "#tool",
+      "#interactive",
+      "#education",
+      "#indie"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/55"
+  },
+  {
     "name": "Left Unsaid",
     "tagline": "Share thoughts anonymously or under a nickname, find nearby conversations, and join interest groups.",
     "logo": "https://leftunsaid.app/apple-touch-icon.png",
