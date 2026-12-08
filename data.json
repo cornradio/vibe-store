@@ -1,5 +1,19 @@
 [
   {
+    "name": "Map-Based Travel Journal",
+    "tagline": "Click the ferry and lighthouse to record your route, then open the chest to finish the journal.",
+    "logo": "https://www.playdrop.ai/create/exercises/create-a-map-based-travel-journal-game.webp",
+    "url": "https://www.playdrop.ai/create/learn/create-a-map-based-travel-journal-game#playtest",
+    "tags": [
+      "#game",
+      "#exploration",
+      "#interactive",
+      "#canvas",
+      "#AI"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/57"
+  },
+  {
     "name": "Time-Trial Ghost",
     "tagline": "Race a replay of your first lap in PlayDrop Team's browser-built time trial.",
     "logo": "https://www.playdrop.ai/create/exercises/build-a-time-trial-racing-ghost.webp",
