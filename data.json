@@ -1,5 +1,19 @@
 [
   {
+    "name": "Time-Trial Ghost",
+    "tagline": "Race a replay of your first lap in PlayDrop Team's browser-built time trial.",
+    "logo": "https://www.playdrop.ai/create/exercises/build-a-time-trial-racing-ghost.webp",
+    "url": "https://www.playdrop.ai/create/learn/build-a-time-trial-racing-ghost#playtest",
+    "tags": [
+      "#game",
+      "#racing",
+      "#interactive",
+      "#experiment",
+      "#AI"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/56"
+  },
+  {
     "name": "精选副业 · Side Hustle Direction Finder",
     "tagline": "面向首次尝试副业的中文五问测评：给出三个可探索的方向、一个起步验证动作和可参考的案例。",
     "logo": "https://jingxuan-fuye.pages.dev/assets/sidehustle-hero.png",
