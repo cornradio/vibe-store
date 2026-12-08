@@ -1,5 +1,18 @@
 [
   {
+    "name": "One-Switch Shape Scan",
+    "tagline": "A short browser experiment where one key picks the shape.",
+    "logo": "https://www.playdrop.ai/create/exercises/make-a-game-with-one-switch.webp",
+    "url": "https://www.playdrop.ai/create/learn/make-a-game-with-one-switch#playtest",
+    "tags": [
+      "#game",
+      "#canvas",
+      "#playtest",
+      "#input"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/60"
+  },
+  {
     "name": "Slope Putt: Two-Hole Putting Challenge",
     "tagline": "A free two-hole browser putting challenge: drag back to aim, release to putt, and read the slope.",
     "logo": "https://www.playdrop.ai/create/exercises/create-a-mini-golf-putting-game.webp",
