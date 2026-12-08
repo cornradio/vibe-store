@@ -1,5 +1,19 @@
 [
   {
+    "name": "Slope Putt: Two-Hole Putting Challenge",
+    "tagline": "A free two-hole browser putting challenge: drag back to aim, release to putt, and read the slope.",
+    "logo": "https://www.playdrop.ai/create/exercises/create-a-mini-golf-putting-game.webp",
+    "url": "https://www.playdrop.ai/create/learn/create-a-mini-golf-putting-game#playtest",
+    "tags": [
+      "#game",
+      "#sports",
+      "#canvas",
+      "#playtest",
+      "#physics"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/59"
+  },
+  {
     "name": "Sketch Steps: Jump Height Playtest",
     "tagline": "Compare a paper sketch with a playable platformer, then change jump height and try the final step again.",
     "logo": "https://www.playdrop.ai/create/exercises/turn-a-sketch-into-a-playable-level.webp",
