@@ -1,5 +1,19 @@
 [
   {
+    "name": "Sketch Steps: Jump Height Playtest",
+    "tagline": "Compare a paper sketch with a playable platformer, then change jump height and try the final step again.",
+    "logo": "https://www.playdrop.ai/create/exercises/turn-a-sketch-into-a-playable-level.webp",
+    "url": "https://www.playdrop.ai/create/learn/turn-a-sketch-into-a-playable-level#playtest",
+    "tags": [
+      "#game",
+      "#platformer",
+      "#leveldesign",
+      "#interactive",
+      "#canvas"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/58"
+  },
+  {
     "name": "Map-Based Travel Journal",
     "tagline": "Click the ferry and lighthouse to record your route, then open the chest to finish the journal.",
     "logo": "https://www.playdrop.ai/create/exercises/create-a-map-based-travel-journal-game.webp",
