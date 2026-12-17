@@ -1,5 +1,18 @@
 [
   {
+    "name": "BharatBox Interactive Demo",
+    "tagline": "Explore a personal cloud in your browser with six interactive apps and temporary sample data, no login needed.",
+    "logo": "https://itspsr.github.io/bharatbox/icon.svg",
+    "url": "https://itspsr.github.io/bharatbox/try.html",
+    "tags": [
+      "#tool",
+      "#utility",
+      "#interactive",
+      "#explore"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/62"
+  },
+  {
     "name": "One-Switch Shape Scan",
     "tagline": "A short browser experiment where one key picks the shape.",
     "logo": "https://www.playdrop.ai/create/exercises/make-a-game-with-one-switch.webp",
