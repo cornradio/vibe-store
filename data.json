@@ -1,5 +1,17 @@
 [
   {
+    "name": "AI Side Hustle Calculator",
+    "tagline": "See how many paid jobs cover your tools and what you earn per hour after fees, delivery time and unpaid sales calls.",
+    "logo": "https://aimakemoney.io/favicon-96.png",
+    "url": "https://aimakemoney.io/tools/ai-side-hustle-calculator",
+    "tags": [
+      "#tool",
+      "#utility",
+      "#interactive"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/63"
+  },
+  {
     "name": "BharatBox Interactive Demo",
     "tagline": "Explore a personal cloud in your browser with six interactive apps and temporary sample data, no login needed.",
     "logo": "https://itspsr.github.io/bharatbox/icon.svg",
