@@ -1,5 +1,18 @@
 [
   {
+    "name": "Voice Note to Prototype by Poppin Cue",
+    "tagline": "Turn a voice note transcript into a Codex prompt, then open a working mystery box built from the sample note.",
+    "logo": "https://lightpage.hqdx.store/p/ejcnk48o/icon.png",
+    "url": "https://lightpage.hqdx.store/p/ejcnk48o/",
+    "tags": [
+      "#tool",
+      "#creative",
+      "#interactive",
+      "#AI"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/64"
+  },
+  {
     "name": "AI Side Hustle Calculator",
     "tagline": "See how many paid jobs cover your tools and what you earn per hour after fees, delivery time and unpaid sales calls.",
     "logo": "https://aimakemoney.io/favicon-96.png",
