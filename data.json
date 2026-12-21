@@ -1,5 +1,19 @@
 [
   {
+    "name": "Standup Tools",
+    "tagline": "A shared standup board with arcade-style speaker draws and optional task tracker integrations.",
+    "logo": "https://standup.tools/brand/st-favicon.png",
+    "url": "https://standup.tools/",
+    "tags": [
+      "#tool",
+      "#game",
+      "#interactive",
+      "#retro",
+      "#productivity"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/65"
+  },
+  {
     "name": "Voice Note to Prototype by Poppin Cue",
     "tagline": "Turn a voice note transcript into a Codex prompt, then open a working mystery box built from the sample note.",
     "logo": "https://lightpage.hqdx.store/p/ejcnk48o/icon.png",
