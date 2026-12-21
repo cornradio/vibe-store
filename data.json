@@ -1,5 +1,19 @@
 [
   {
+    "name": "LAST DERBY — Five-Race Demo",
+    "tagline": "Pick a horse and time one radio call per race to clear a debt in five races (19+, simulated betting, no real money).",
+    "logo": "https://img.itch.zone/aW1nLzM0MDIxMDI2LnBuZw==/original/ZCGcyK.png",
+    "url": "https://last-derby-demo.malshue.chatgpt.site/?lang=en",
+    "tags": [
+      "#game",
+      "#strategy",
+      "#retro",
+      "#interactive",
+      "#AI"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/66"
+  },
+  {
     "name": "Standup Tools",
     "tagline": "A shared standup board with arcade-style speaker draws and optional task tracker integrations.",
     "logo": "https://standup.tools/brand/st-favicon.png",
