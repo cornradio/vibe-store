@@ -1,5 +1,18 @@
 [
   {
+    "name": "Klakk Keyboard Sound Preview",
+    "tagline": "Compare 14 keyboard sounds in your browser for free before trying the paid Windows or Mac app.",
+    "logo": "https://tryklakk.com/assets/images/logo.png",
+    "url": "https://tryklakk.com/en/keyboard-sounds/",
+    "tags": [
+      "#tool",
+      "#interactive",
+      "#audio",
+      "#keyboard"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/67"
+  },
+  {
     "name": "LAST DERBY — Five-Race Demo",
     "tagline": "Pick a horse and time one radio call per race to clear a debt in five races (19+, simulated betting, no real money).",
     "logo": "https://img.itch.zone/aW1nLzM0MDIxMDI2LnBuZw==/original/ZCGcyK.png",
