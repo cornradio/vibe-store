@@ -1,5 +1,18 @@
 [
   {
+    "name": "Order Check",
+    "tagline": "Find four packing discrepancies hidden behind matching 40-item totals, then compare your own orders and shipments without uploading either file.",
+    "logo": "https://lz020316.github.io/order-check/icon.svg",
+    "url": "https://lz020316.github.io/order-check/#sample",
+    "tags": [
+      "#tool",
+      "#utility",
+      "#interactive",
+      "#ecommerce"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/70"
+  },
+  {
     "name": "Sundial Strait",
     "tagline": "Sail every route once in this daily ferry puzzle where each crossing flips the sky between day and night.",
     "logo": "https://lz020316.github.io/sundial-strait/icon.png",
