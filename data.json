@@ -1,5 +1,20 @@
 [
   {
+    "name": "Echo Squad — Reverse Tide",
+    "tagline": "Two shots left! Bounce around moving reefs and crack a crab king’s shields in three free puzzles built with Codex by Echo Squad Studio.",
+    "logo": "https://echo-squad-bay.workspace-689088.chatgpt.site/tide/cover.png",
+    "url": "https://echo-squad-bay.workspace-689088.chatgpt.site/tide/",
+    "tags": [
+      "#game",
+      "#puzzle",
+      "#arcade",
+      "#interactive",
+      "#AI",
+      "#mobile"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/68"
+  },
+  {
     "name": "Klakk Keyboard Sound Preview",
     "tagline": "Compare 14 keyboard sounds in your browser for free before trying the paid Windows or Mac app.",
     "logo": "https://tryklakk.com/assets/images/logo.png",
