@@ -1,5 +1,18 @@
 [
   {
+    "name": "Sundial Strait",
+    "tagline": "Sail every route once in this daily ferry puzzle where each crossing flips the sky between day and night.",
+    "logo": "https://lz020316.github.io/sundial-strait/icon.png",
+    "url": "https://lz020316.github.io/sundial-strait/#daily",
+    "tags": [
+      "#game",
+      "#puzzle",
+      "#chill",
+      "#interactive"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/69"
+  },
+  {
     "name": "Echo Squad — Reverse Tide",
     "tagline": "Two shots left! Bounce around moving reefs and crack a crab king’s shields in three free puzzles built with Codex by Echo Squad Studio.",
     "logo": "https://echo-squad-bay.workspace-689088.chatgpt.site/tide/cover.png",
