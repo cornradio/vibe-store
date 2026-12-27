@@ -1,5 +1,18 @@
 [
   {
+    "name": "Cue Room",
+    "tagline": "Dub a short scene in your browser, trade lines with a friend on one mic, and replay the scene in your own voices.",
+    "logo": "https://www.google.com/s2/favicons?domain=playvoiceovergame.com&sz=128",
+    "url": "https://playvoiceovergame.com/",
+    "tags": [
+      "#game",
+      "#creative",
+      "#interactive",
+      "#voice-acting"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/72"
+  },
+  {
     "name": "资料星球 · Resource Planet",
     "tagline": "Search Chinese study collections, preview their lesson filenames and save a shortlist in your browser. Built with Codex and submitted by the operator with AI assistance.",
     "logo": "https://resources.packscena.com/assets/favicon.svg",
