@@ -1,5 +1,18 @@
 [
   {
+    "name": "Dearly",
+    "tagline": "Write up to ten “open when” letters with photos or voice notes and share them as one digital gift by link or QR code.",
+    "logo": "https://openwhenlettersonline.com/dearly-logo.svg",
+    "url": "https://openwhenlettersonline.com/",
+    "tags": [
+      "#creative",
+      "#interactive",
+      "#writing",
+      "#tool"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/73"
+  },
+  {
     "name": "Cue Room",
     "tagline": "Dub a short scene in your browser, trade lines with a friend on one mic, and replay the scene in your own voices.",
     "logo": "https://www.google.com/s2/favicons?domain=playvoiceovergame.com&sz=128",
