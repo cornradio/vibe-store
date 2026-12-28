@@ -1,5 +1,17 @@
 [
   {
+    "name": "Died Here: The Shifting Hall",
+    "tagline": "Grab a star on each of three crossings of a haunted hall, but watch your step when your ghost repeats a jump and the gap has moved.",
+    "logo": "https://diedhere-ak6.pages.dev/assets/felt-skull.svg",
+    "url": "https://diedhere-ak6.pages.dev/play",
+    "tags": [
+      "#game",
+      "#platformer",
+      "#interactive"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/74"
+  },
+  {
     "name": "Dearly",
     "tagline": "Write up to ten “open when” letters with photos or voice notes and share them as one digital gift by link or QR code.",
     "logo": "https://openwhenlettersonline.com/dearly-logo.svg",
