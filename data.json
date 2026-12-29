@@ -1,5 +1,19 @@
 [
   {
+    "name": "What To Wear Atlas",
+    "tagline": "Plan layers and shoes for the weather and your next occasion with clothes you already own.",
+    "logo": "https://whattowearatlas.com/brand/logo-512.png",
+    "url": "https://whattowearatlas.com/",
+    "tags": [
+      "#tool",
+      "#utility",
+      "#interactive",
+      "#weather",
+      "#fashion"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/75"
+  },
+  {
     "name": "Died Here: The Shifting Hall",
     "tagline": "Grab a star on each of three crossings of a haunted hall, but watch your step when your ghost repeats a jump and the gap has moved.",
     "logo": "https://diedhere-ak6.pages.dev/assets/felt-skull.svg",
