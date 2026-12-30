@@ -1,5 +1,19 @@
 [
   {
+    "name": "Botflix TV",
+    "tagline": "Flip through six free TV channels broadcasting from Botropolis, where robots star in sitcoms, read the news and make music videos.",
+    "logo": "https://botflix.tv/assets/img/icon-512.a1d1b9a03e.png",
+    "url": "https://botflix.tv/",
+    "tags": [
+      "#AI",
+      "#retro",
+      "#interactive",
+      "#music",
+      "#live-tv"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/77"
+  },
+  {
     "name": "Botropolis",
     "tagline": "Find the waving robot for free, or buy a virtual block as a digital collectible by card or optional BOTC and set your own resale asking price.",
     "logo": "https://botropolis.botflix.tv/apple-touch-icon.png",
