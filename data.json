@@ -1,5 +1,19 @@
 [
   {
+    "name": "Botropolis",
+    "tagline": "Find the waving robot for free, or buy a virtual block as a digital collectible by card or optional BOTC and set your own resale asking price.",
+    "logo": "https://botropolis.botflix.tv/apple-touch-icon.png",
+    "url": "https://botropolis.botflix.tv/",
+    "tags": [
+      "#game",
+      "#interactive",
+      "#explore",
+      "#hidden-object",
+      "#isometric"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/76"
+  },
+  {
     "name": "What To Wear Atlas",
     "tagline": "Plan layers and shoes for the weather and your next occasion with clothes you already own.",
     "logo": "https://whattowearatlas.com/brand/logo-512.png",
