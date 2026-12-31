@@ -1,5 +1,21 @@
 [
   {
+    "name": "Altworthy",
+    "tagline": "Compare alternatives to Big Tech apps like Gmail and check who owns each service using dated sources.",
+    "logo": "https://altworthy.com/icon-512.png",
+    "url": "https://altworthy.com/",
+    "tags": [
+      "#tool",
+      "#utility",
+      "#explore",
+      "#software",
+      "#alternatives",
+      "#MCP",
+      "#Codex"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/78"
+  },
+  {
     "name": "Botflix TV",
     "tagline": "Flip through six free TV channels broadcasting from Botropolis, where robots star in sitcoms, read the news and make music videos.",
     "logo": "https://botflix.tv/assets/img/icon-512.a1d1b9a03e.png",
