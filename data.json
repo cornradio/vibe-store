@@ -1,5 +1,18 @@
 [
   {
+    "name": "Silver Palace Pull Calculator",
+    "tagline": "Enter tickets and crystals to check a pull budget",
+    "logo": "https://github.com/user-attachments/assets/2c7df099-a395-4c6b-92ba-118f08c0628a",
+    "url": "https://www.silverpalace-wiki.wiki/guide/pull-calculator",
+    "tags": [
+      "#tool",
+      "#utility",
+      "#companion",
+      "#calculator"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/81"
+  },
+  {
     "name": "ANANTA City Atlas",
     "tagline": "Compare city views and mark ANANTA landmarks",
     "logo": "https://github.com/user-attachments/assets/a48b5d92-cd55-4cb5-bf67-b2f5bf3da219",
