@@ -1,5 +1,18 @@
 [
   {
+    "name": "ANANTA City Atlas",
+    "tagline": "Compare city views and mark ANANTA landmarks",
+    "logo": "https://github.com/user-attachments/assets/a48b5d92-cd55-4cb5-bf67-b2f5bf3da219",
+    "url": "https://www.anantawiki.wiki/maps",
+    "tags": [
+      "#tool",
+      "#interactive",
+      "#explore",
+      "#companion"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/80"
+  },
+  {
     "name": "Tropico 7 Building Finder",
     "tagline": "Search 94 buildings in the first two listed eras",
     "logo": "https://github.com/user-attachments/assets/51902fa0-7410-457f-ba71-3fc0e2bfcc61",
