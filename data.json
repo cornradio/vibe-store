@@ -1,5 +1,18 @@
 [
   {
+    "name": "Tropico 7 Building Finder",
+    "tagline": "Search 94 buildings in the first two listed eras",
+    "logo": "https://github.com/user-attachments/assets/51902fa0-7410-457f-ba71-3fc0e2bfcc61",
+    "url": "https://www.tropico7.online/database/buildings",
+    "tags": [
+      "#tool",
+      "#database",
+      "#utility",
+      "#companion"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/79"
+  },
+  {
     "name": "Altworthy",
     "tagline": "Compare alternatives to Big Tech apps like Gmail and check who owns each service using dated sources.",
     "logo": "https://altworthy.com/icon-512.png",
