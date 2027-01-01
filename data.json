@@ -1,5 +1,18 @@
 [
   {
+    "name": "Stranger Than Heaven Era Map",
+    "tagline": "Trace the five settings of Stranger Than Heaven",
+    "logo": "https://github.com/user-attachments/assets/97293865-87c3-42a6-922a-f5984b1c47c6",
+    "url": "https://www.strangerthanheaven.site/maps",
+    "tags": [
+      "#tool",
+      "#interactive",
+      "#history",
+      "#companion"
+    ],
+    "source_issue": "https://github.com/cornradio/vibe-store/issues/83"
+  },
+  {
     "name": "GTA6Maps.wiki",
     "tagline": "Filter a GTA VI map and check off visited stops",
     "logo": "https://github.com/user-attachments/assets/0a2f4c52-9bce-44e7-ba5a-ef4620061a40",
